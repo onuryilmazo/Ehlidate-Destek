@@ -33,4 +33,4 @@ Ehlidate, kullanıcı gizliliğine önem verir. Uygulama kullanımı sırasında
 
 **Uygulama adı:** Ehlidate  
 **Platform:** iOS  
-**Destek dili:** Türkçe
+**Destek dili:** Türkçe 
